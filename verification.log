@@ -1,0 +1,18 @@
+X=100000000000000
+pairs (p,r) checked: 844
+worst B=3853 at p=113 r=11
+N0=B^2+127=14845736
+negative control (B minimal at worst pair): PASS
+direct census n<=2000000: 41 terms, largest 1722
+terms file: 41 terms, largest 1722, all genuine
+survivors: 170055 all with first-witness verified, max k=41, fnv1a64=1096decce94fa556
+survivors<=10000000000: 14
+survivors<=100000000000: 197
+survivors<=1000000000000: 1636
+survivors<=10000000000000: 16314
+survivors<=100000000000000: 170055
+negative controls: PASS
+ALL CHECKS PASS
+alt survivors n<=10000000000: 14
+main survivors n<=10000000000: 14
+ALT PASS: survivor lists identical
